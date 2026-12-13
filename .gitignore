@@ -1,0 +1,6 @@
+*.pt
+*.pth
+.env
+__pycache__/
+.venv/
+data/

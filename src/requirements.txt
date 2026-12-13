@@ -1,0 +1,10 @@
+torch>=2.5
+numpy
+pillow
+opencv-python
+scikit-image
+scipy
+pandas
+matplotlib
+jupyter
+streamlit
