@@ -1,0 +1,38 @@
+{
+ "epochs": 100,
+ "n_epochs_decay": 100,
+ "eval_every": 5,
+ "patience": 8,
+ "seed": 42,
+ "batch_size": 8,
+ "amp": true,
+ "crop": 256,
+ "name": "abl_D_no_aspp",
+ "generator": "unet_plus",
+ "norm_g": "instance",
+ "attention": true,
+ "aspp": false,
+ "residual": true,
+ "dropout_p": 0.3,
+ "norm_d": "instance",
+ "spectral_d": true,
+ "gan_mode": "lsgan",
+ "data_mode": "multiscale",
+ "scale_range": [
+  0.4266666666666667,
+  1.0
+ ],
+ "photo_strength": 1.0,
+ "rot90": true,
+ "ema": 0.999,
+ "lambdas": {
+  "gan": 1,
+  "l1": 100,
+  "edge": 10,
+  "cldice": 5,
+  "tversky": 2
+ },
+ "tversky_alpha": 0.5,
+ "tversky_beta": 0.5,
+ "topo_warmup_epochs": 10
+}

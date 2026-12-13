@@ -1,0 +1,23 @@
+{
+ "epochs": 100,
+ "n_epochs_decay": 100,
+ "eval_every": 5,
+ "patience": 8,
+ "seed": 42,
+ "batch_size": 4,
+ "amp": true,
+ "crop": 256,
+ "name": "C_cldice",
+ "generator": "unet_256",
+ "norm_g": "batch",
+ "norm_d": "batch",
+ "gan_mode": "vanilla",
+ "data_mode": "resize",
+ "lambdas": {
+  "gan": 1,
+  "l1": 100,
+  "edge": 10,
+  "cldice": 5
+ },
+ "topo_warmup_epochs": 10
+}

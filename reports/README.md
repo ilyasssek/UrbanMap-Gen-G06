@@ -1,1 +1,1 @@
-Full French and English PDFs are available locally for academic submission. Image-bearing versions are withheld from public distribution pending rights review.
+French and English editable articles (text-only public copies). Full illustrated PDFs remain local pending imagery redistribution review.

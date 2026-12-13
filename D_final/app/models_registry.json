@@ -1,0 +1,17 @@
+{
+ "_comment": "Paths are relative to UrbanMap_Final/ (or absolute). 'arch' is required for legacy checkpoints saved without config (unet_256 = reference Pix2Pix U-Net). 'scale' = inference scale chosen on validation. Copy the old checkpoints (deployment_final/A.pt, B.pt, C.pt, B_V2.pt, V7, V8, V9, D_aug_improved) into checkpoints/legacy/ — nothing is deleted.",
+ "models": [
+  {"name": "D_final", "path": "checkpoints/D_final/best.pt", "default": true},
+  {"name": "A_pix2pix", "path": "checkpoints/A_pix2pix/best.pt"},
+  {"name": "B_edge", "path": "checkpoints/B_edge/best.pt"},
+  {"name": "C_cldice", "path": "checkpoints/C_cldice/best.pt"},
+  {"name": "legacy_A", "path": "checkpoints/legacy/A.pt", "arch": "unet_256"},
+  {"name": "legacy_B", "path": "checkpoints/legacy/B.pt", "arch": "unet_256"},
+  {"name": "legacy_C", "path": "checkpoints/legacy/C.pt", "arch": "unet_256"},
+  {"name": "legacy_B_V2", "path": "checkpoints/legacy/B_V2.pt", "arch": "unet_256", "scale": 0.8533},
+  {"name": "legacy_V7", "path": "checkpoints/legacy/V7.pt", "arch": "unet_256"},
+  {"name": "legacy_V8", "path": "checkpoints/legacy/V8.pt", "arch": "unet_256"},
+  {"name": "legacy_V9", "path": "checkpoints/legacy/V9.pt", "arch": "unet_256"},
+  {"name": "legacy_D_aug_improved", "path": "checkpoints/legacy/D_aug_improved.pt", "arch": "unet_256"}
+ ]
+}
